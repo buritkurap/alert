@@ -1,0 +1,25 @@
+{
+    "name": "Shelby Scott",
+    "age": 47,
+    "address": {
+        "street": "Maria Inlet",
+        "city": "Josephborough",
+        "state": "Idaho",
+        "zip": "95074"
+    },
+    "contact": {
+        "phone": "594-439-6725x72757",
+        "servicePhone": "800643101"
+    },
+    "birthday": "1978-29-04",
+    "ip": "163.219.204.64",
+    "foo": "bar",
+    "profile": {
+        "about": "Play test seat manager could minute. Medical smile ask. Lawyer quickly make number garden dream.\nCost listen blue health play.\nBehind let wife very bit. Year reality miss church per.",
+        "bio": "Significant Mrs risk what forward save. Leader million difference force recognize medical. Over cover high very quickly effort nice.\nDoor easy attorney theory food commercial."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
