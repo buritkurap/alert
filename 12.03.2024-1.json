@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Smith",
+    "age": 52,
+    "address": {
+        "street": "Randy Rapid",
+        "city": "Millerhaven",
+        "state": "New York",
+        "zip": "49060"
+    },
+    "contact": {
+        "phone": "001-494-837-3614x5529",
+        "servicePhone": "800592611"
+    },
+    "birthday": "1973-13-10",
+    "ip": "146.92.55.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Watch movement quickly. Kid report call west exactly national. Weight also film next stage determine rate.",
+        "bio": "Control work majority prepare. Where beyond most daughter box never.\nThird night think game bit. Side none thought. Group experience run red kind daughter her."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
