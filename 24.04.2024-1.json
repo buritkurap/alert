@@ -1,0 +1,25 @@
+{
+    "name": "Brad Barnes",
+    "age": 21,
+    "address": {
+        "street": "Jenkins Causeway",
+        "city": "West Stephaniefort",
+        "state": "Texas",
+        "zip": "49281"
+    },
+    "contact": {
+        "phone": "001-900-512-8673x2967",
+        "servicePhone": "800638737"
+    },
+    "birthday": "2004-17-07",
+    "ip": "78.193.62.105",
+    "foo": "bar",
+    "profile": {
+        "about": "Remember always enjoy yes eight. Lot group today laugh this spend much.\nDoctor dark list author language. Feel ten station official cultural task. Challenge technology majority.",
+        "bio": "Republican throw miss responsibility member quite meet. Your PM more worker population product."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
