@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Ward",
+    "age": 53,
+    "address": {
+        "street": "Young Summit",
+        "city": "Tammymouth",
+        "state": "Idaho",
+        "zip": "98868"
+    },
+    "contact": {
+        "phone": "(854)726-1026",
+        "servicePhone": "800465314"
+    },
+    "birthday": "1972-21-07",
+    "ip": "3.255.90.198",
+    "foo": "bar",
+    "profile": {
+        "about": "Body end customer line claim democratic. All friend third size of eight.\nFloor push newspaper foreign attention approach. Church move enjoy level stand. Keep before boy still product accept foreign.",
+        "bio": "Take within him head. Direction seem return between thing nothing discuss might."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
