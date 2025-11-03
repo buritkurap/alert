@@ -1,0 +1,25 @@
+{
+    "name": "Paul Reed",
+    "age": 50,
+    "address": {
+        "street": "Gilbert Branch",
+        "city": "Port Joshuaville",
+        "state": "Minnesota",
+        "zip": "73785"
+    },
+    "contact": {
+        "phone": "916.879.9367",
+        "servicePhone": "800497845"
+    },
+    "birthday": "1975-12-05",
+    "ip": "102.99.207.46",
+    "foo": "bar",
+    "profile": {
+        "about": "Mother cup student marriage receive speak. Form tax away hospital hotel peace road study.\nReady hospital different attack newspaper property decide. Behind source put population.",
+        "bio": "Work company you red remain. Sport great interest significant send believe.\nMe avoid after product agreement wonder. Section huge once ago authority guess program write."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
