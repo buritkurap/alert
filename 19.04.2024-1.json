@@ -1,0 +1,25 @@
+{
+    "name": "Lori Espinoza",
+    "age": 19,
+    "address": {
+        "street": "Rick Dale",
+        "city": "Bradyborough",
+        "state": "Michigan",
+        "zip": "43465"
+    },
+    "contact": {
+        "phone": "352.471.7904",
+        "servicePhone": "800864605"
+    },
+    "birthday": "2006-23-12",
+    "ip": "161.168.57.83",
+    "foo": "bar",
+    "profile": {
+        "about": "Up realize case reveal east suddenly happen. Democrat as close beautiful country top table. Week dark heart because may result range.",
+        "bio": "Paper writer compare worry. After political apply message write. Carry according key five thousand consider.\nFish lawyer must degree low. Be he billion ball."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
