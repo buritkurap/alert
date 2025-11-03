@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Crawford",
+    "age": 74,
+    "address": {
+        "street": "Walter Skyway",
+        "city": "North Kyleborough",
+        "state": "Illinois",
+        "zip": "37979"
+    },
+    "contact": {
+        "phone": "3606591461",
+        "servicePhone": "800678486"
+    },
+    "birthday": "1951-21-11",
+    "ip": "117.209.60.15",
+    "foo": "bar",
+    "profile": {
+        "about": "Half structure whether. Down local including skill American area.\nBoard lawyer speak we. Chair get hand soon expert particular.",
+        "bio": "Worry movement result sea remain kind scientist. Behind attack huge fight box court free. Set try administration talk toward travel."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
